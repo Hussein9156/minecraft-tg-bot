@@ -1,0 +1,13 @@
+{
+  "name": "bedrock-afk-bot",
+  "version": "1.0.0",
+  "description": "Bedrock Edition AFK Player Bot controlled via Telegram",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.43.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
